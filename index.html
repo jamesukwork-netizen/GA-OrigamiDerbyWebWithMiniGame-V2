@@ -1,0 +1,1604 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>ORIGAMI おりがみ — Authentic Japanese Cuisine &amp; Boutique Pantry | Derby</title>
+  <meta name="description" content="Origami at 26–28 Green Lane, Derby. Authentic Japanese teishoku set meals, hand-rolled temaki sushi, katsu curry, and a curated boutique Japanese pantry." />
+  <meta name="theme-color" content="#111316" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="ORIGAMI おりがみ — Authentic Japanese Cuisine &amp; Shop, Derby" />
+  <meta property="og:description" content="Contemporary Japanese dining and boutique Japanese pantry at 26–28 Green Lane, Derby." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/images/hero-temaki.jpg" />
+
+  <!-- Inline SVG Favicon (Origami 6-Petal Faceted Rosette Crest) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111316'/%3E%3Cg transform='translate(32,32)' stroke='%23DEC08B' stroke-width='1.8' fill='none' stroke-linejoin='round'%3E%3Cpolygon points='0,-22 8,-8 0,-2 -8,-8' fill='%23C8A165' fill-opacity='0.28'/%3E%3Cpolygon points='19,-11 11,3 2,1 4,-10' fill='%23C8A165' fill-opacity='0.14'/%3E%3Cpolygon points='19,11 3,11 2,1 11,3' fill='%23C8A165' fill-opacity='0.28'/%3E%3Cpolygon points='0,22 -8,8 0,2 8,8' fill='%23C8A165' fill-opacity='0.14'/%3E%3Cpolygon points='-19,11 -11,-3 -2,-1 -4,10' fill='%23C8A165' fill-opacity='0.28'/%3E%3Cpolygon points='-19,-11 -3,-11 -2,-1 -11,-3' fill='%23C8A165' fill-opacity='0.14'/%3E%3Ccircle r='3.5' fill='%23B43828' stroke='none'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <!-- Typography (Graceful fallback to system CJK & Latin serif/sans when offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">Skip to main content</a>
+
+  <!-- Reusable Crisp Brand SVG Definitions -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none;" aria-hidden="true">
+    <defs>
+      <!-- Signature 6-petal Origami Faceted Rosette (echoes Origami Derby's noren emblem) -->
+      <symbol id="origami-crest" viewBox="0 0 64 64">
+        <g transform="translate(32,32)" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" fill="none">
+          <polygon points="0,-27 9,-11 0,-3 -9,-11" fill="currentColor" fill-opacity="0.22" />
+          <polygon points="0,-27 9,-11 0,-13" fill="currentColor" fill-opacity="0.12" />
+          <polygon points="23.4,-13.5 13.8,2.5 2.6,1.5 5.2,-12.2" fill="currentColor" fill-opacity="0.10" />
+          <polygon points="23.4,13.5 4.8,13.5 2.6,1.5 13.8,2.5" fill="currentColor" fill-opacity="0.22" />
+          <polygon points="0,27 -9,11 0,3 9,11" fill="currentColor" fill-opacity="0.10" />
+          <polygon points="-23.4,13.5 -13.8,-2.5 -2.6,-1.5 -5.2,12.2" fill="currentColor" fill-opacity="0.22" />
+          <polygon points="-23.4,-13.5 -4.8,-13.5 -2.6,-1.5 -13.8,-2.5" fill="currentColor" fill-opacity="0.10" />
+          <polygon points="0,-7 6,-3.5 6,3.5 0,7 -6,3.5 -6,-3.5" stroke-width="1.35" />
+          <circle r="2.2" fill="#B43828" stroke="none" />
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Scroll Progress Gold Hairline -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- ======================================================================
+       HEADER / NAVIGATION + TRILINGUAL LANGUAGE SWITCHER
+       ====================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-lockup" aria-label="Origami Derby Home">
+        <svg class="brand-crest" aria-hidden="true"><use href="#origami-crest" /></svg>
+        <span class="brand-text">
+          <span class="brand-name">ORIGAMI</span>
+          <span class="brand-sub" data-i18n="brandSub">おりがみ · DERBY</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#story" data-i18n="navStory">Story</a></li>
+          <li><a class="nav-link" href="#dishes" data-i18n="navDishes">Dishes</a></li>
+          <li><a class="nav-link" href="#chef" data-i18n="navChef">The Chef</a></li>
+          <li><a class="nav-link" href="#menu" data-i18n="navMenu">Menu</a></li>
+          <li><a class="nav-link" href="#game" data-i18n="navGame">Mini-Game</a></li>
+          <li><a class="nav-link" href="#pantry" data-i18n="navPantry">Pantry</a></li>
+          <li><a class="nav-link" href="#visit" data-i18n="navVisit">Visit</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh-Hant" aria-pressed="false">繁中</button>
+          <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">日本語</button>
+        </div>
+
+        <a href="#visit" class="nav-cta" data-i18n="navCta">Hours &amp; Location</a>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <ul class="mobile-drawer__list">
+      <li><a class="mobile-drawer__link" href="#story"><span data-i18n="drawerStory">Our Story</span> <small>物語</small></a></li>
+      <li><a class="mobile-drawer__link" href="#dishes"><span data-i18n="drawerDishes">Signature Dishes</span> <small>名物</small></a></li>
+      <li><a class="mobile-drawer__link" href="#chef"><span data-i18n="drawerChef">The Chef</span> <small>料理長</small></a></li>
+      <li><a class="mobile-drawer__link" href="#menu"><span data-i18n="drawerMenu">The Menu</span> <small>お品書き</small></a></li>
+      <li><a class="mobile-drawer__link" href="#game"><span data-i18n="drawerGame">Tasting Game</span> <small>遊び</small></a></li>
+      <li><a class="mobile-drawer__link" href="#pantry"><span data-i18n="drawerPantry">Space &amp; Pantry</span> <small>空間</small></a></li>
+      <li><a class="mobile-drawer__link" href="#visit"><span data-i18n="drawerVisit">Visit &amp; Hours</span> <small>ご案内</small></a></li>
+    </ul>
+    <div class="mobile-drawer__meta">
+      <p>26–28 Green Lane, Derby DE1 1RP</p>
+      <p><a href="tel:+447938100089">07938 100089</a> · <span id="mobileHoursBadge">Derby, UK</span></p>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         SECTION 1 — HERO (Sumi Charcoal & Fluted Slat Texture)
+         ==================================================================== -->
+    <section class="hero bg-fluted" id="home" aria-label="Welcome to Origami Derby">
+      <div class="hero-jp-vertical" aria-hidden="true">おりがみ · 日本料理と和食材 · ダービー</div>
+
+      <svg class="hero-origami-bg" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <polygon points="200,20 370,130 305,345 95,345 30,130" stroke="currentColor" stroke-width="1" />
+        <polygon points="200,20 305,345 30,130" stroke="currentColor" stroke-width="0.8" />
+        <polygon points="200,20 370,130 95,345" stroke="currentColor" stroke-width="0.8" />
+        <line x1="30" y1="130" x2="370" y2="130" stroke="currentColor" stroke-width="0.7" />
+      </svg>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-status-row reveal">
+            <span class="location-pill">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <path d="M12 21s7-6.2 7-11.5A7 7 0 1 0 5 9.5C5 14.8 12 21 12 21Z" />
+                <circle cx="12" cy="9.5" r="2.3" />
+              </svg>
+              <span data-i18n="heroLocation">26–28 Green Lane · Derby</span>
+            </span>
+            <span class="status-badge" id="liveHoursBadge" aria-live="polite">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="liveHoursText">Tue–Sun Dining</span>
+            </span>
+          </div>
+
+          <h1 class="hero-title reveal reveal-delay-1" data-i18n-html="heroTitleHtml">
+            The Quiet Art of<br />
+            <em>Authentic</em> Japanese<br />
+            Dining
+          </h1>
+
+          <p class="hero-lead reveal reveal-delay-2" data-i18n-html="heroLeadHtml">
+            Step through our linen <em>noren</em> into a tranquil corner of Japan in the heart of Derby.
+            From crisp hand-rolled <em>temaki</em> sushi and golden panko <em>teishoku</em> trays to our
+            adjoining boutique Japanese pantry, every detail at Origami is folded with care.
+          </p>
+
+          <div class="hero-actions reveal reveal-delay-3">
+            <a href="#menu" class="btn btn-primary">
+              <span data-i18n="heroBtnMenu">Explore the Menu</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#game" class="btn btn-outline">
+              <span data-i18n="heroBtnGame">Play Food Match</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights reveal reveal-delay-3">
+            <div>
+              <span class="hero-stat__val">5.0 ★</span>
+              <span class="hero-stat__label" data-i18n="heroStat1Label">140+ Google Reviews</span>
+            </div>
+            <div>
+              <span class="hero-stat__val" data-i18n="heroStat2Val">Teishoku</span>
+              <span class="hero-stat__label" data-i18n="heroStat2Label">Handcrafted Daily</span>
+            </div>
+            <div>
+              <span class="hero-stat__val" data-i18n="heroStat3Val">Dine &amp; Shop</span>
+              <span class="hero-stat__label" data-i18n="heroStat3Label">Japanese Pantry</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-2">
+          <span class="corner-bracket corner-bracket--tl" aria-hidden="true"></span>
+          <span class="corner-bracket corner-bracket--br" aria-hidden="true"></span>
+
+          <div class="hero-frame">
+            <img
+              src="assets/images/hero-temaki.jpg"
+              alt="Origami Derby signature five-piece hand-rolled temaki sushi set served alongside red-and-black lacquerware miso soup"
+              width="1200"
+              height="1000"
+              fetchpriority="high"
+            />
+            <div class="hero-caption-card">
+              <div>
+                <span class="hero-caption__jp">手巻き寿司 五貫セット</span>
+                <span class="hero-caption__title" data-i18n="heroCaptionTitle">Five-Piece Hand-Rolled Temaki</span>
+              </div>
+              <div class="hanko-seal" aria-hidden="true">折紙</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#story" class="scroll-cue" aria-label="Scroll down to Our Story">
+        <span data-i18n="scrollLabel">Scroll</span>
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2 — OUR STORY (Warm Washi Paper Surface)
+         ==================================================================== -->
+    <section class="section bg-washi" id="story" aria-labelledby="story-heading">
+      <div class="container story-grid">
+        <div class="story-media reveal">
+          <div class="story-badge">
+            <span data-i18n="storyBadgeSub">ダービー · グリーンレーン</span>
+            <strong data-i18n="storyBadgeTitle">Cuisine &amp; Pantry</strong>
+          </div>
+
+          <div class="story-photo-main">
+            <img
+              src="assets/images/interior-dining.jpg"
+              alt="Origami Derby dining room featuring charcoal fluted walls, charred wood panelling, walnut tables, woven oak chairs, and framed Great Wave artwork"
+              width="960"
+              height="960"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="story-photo-inset">
+            <img
+              src="assets/images/shopfront-origami.jpg"
+              alt="Origami Japanese cuisine and shop exterior at 26 to 28 Green Lane, Derby with matte black signage and timber entrance doors"
+              width="1280"
+              height="720"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="story-body reveal reveal-delay-1">
+          <div class="eyebrow">
+            <span data-i18n="storyEyebrow">Our Story</span> <span class="jp-sub">物語</span>
+          </div>
+          <h2 class="section-title" id="story-heading" data-i18n-html="storyTitleHtml">
+            Where Quiet Craft Meets <em>Warm Hospitality</em>
+          </h2>
+          <p data-i18n-html="storyP1Html">
+            Nestled at 26–28 Green Lane in Derby city centre, <strong>Origami</strong> was created to
+            share the genuine warmth and quiet artistry of Japanese everyday dining. Behind our matte
+            charcoal facade and unbleached linen <em>noren</em> curtains, our space blends fluted sumi
+            woodwork, charred timber grain, and warm honey oak into an unhurried sanctuary.
+          </p>
+          <p data-i18n-html="storyP2Html">
+            Rather than chasing trends, we focus on authentic Japanese comfort prepared with discipline:
+            complete <em>teishoku</em> wooden trays anchored by steaming Japanese rice, fragrant seaweed
+            miso soup, and cloud-light shredded <em>sengiri</em> cabbage. Before you leave, explore our
+            adjoining boutique grocery corner to bring imported Japanese teas, snacks, and pantry
+            essentials home.
+          </p>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 11h16a8 8 0 0 1-16 0Z" />
+                  <path d="M8 19h8" />
+                  <path d="M7 7l10-3" />
+                  <path d="M9 9l8-2" />
+                </svg>
+              </div>
+              <h3 data-i18n="pillar1Title">Ichiju-Sansai</h3>
+              <p data-i18n="pillar1Desc">Balanced wooden-tray set meals pairing main dishes with miso soup, pickles, rice &amp; crisp cabbage.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3L20 11L12 21L4 11Z" />
+                  <path d="M12 3V21" />
+                  <path d="M4 11H20" />
+                </svg>
+              </div>
+              <h3 data-i18n="pillar2Title">Fresh to Order</h3>
+              <p data-i18n="pillar2Desc">Crisp toasted nori hand rolls, airy panko cutlets rested on wire racks, and house-glazed grills.</p>
+            </article>
+
+            <article class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 10h10v5a5 5 0 0 1-10 0v-5Z" />
+                  <path d="M16 11h2a2 2 0 0 1 0 4h-2" />
+                  <path d="M9 6c0-1.2 1-1.5 1-2.5" />
+                  <path d="M13 6c0-1.2 1-1.5 1-2.5" />
+                </svg>
+              </div>
+              <h3 data-i18n="pillar3Title">Boutique Pantry</h3>
+              <p data-i18n="pillar3Desc">Curated Japanese teas, Ramune sodas, sauces, and authentic treats steps from your dining table.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3 — SIGNATURE DISHES SHOWCASE (Sumi Charcoal Gallery)
+         ==================================================================== -->
+    <section class="section bg-fluted" id="dishes" aria-labelledby="dishes-heading">
+      <div class="container">
+        <div class="dishes-header-bar">
+          <div class="section-header reveal">
+            <div class="eyebrow">
+              <span data-i18n="dishesEyebrow">Culinary Highlights</span> <span class="jp-sub">名物料理</span>
+            </div>
+            <h2 class="section-title" id="dishes-heading" data-i18n-html="dishesTitleHtml">
+              Signature <em>Creations</em>
+            </h2>
+            <p class="section-lead" data-i18n="dishesLead">
+              A glimpse into our kitchen's most loved dishes — select any photograph to inspect tasting notes and accompaniments.
+            </p>
+          </div>
+
+          <div class="filter-pills reveal reveal-delay-1" role="group" aria-label="Filter signature dishes">
+            <button type="button" class="filter-pill is-active" data-filter="all" data-i18n="filterAll">All</button>
+            <button type="button" class="filter-pill" data-filter="teishoku" data-i18n="filterTeishoku">Teishoku Sets</button>
+            <button type="button" class="filter-pill" data-filter="sushi-small" data-i18n="filterSushiSmall">Sushi &amp; Small Plates</button>
+            <button type="button" class="filter-pill" data-filter="sweet" data-i18n="filterSweet">Sweet Finish</button>
+          </div>
+        </div>
+
+        <div class="dishes-grid" id="dishesGrid">
+          <!-- Dish 1 -->
+          <button
+            type="button"
+            class="dish-card reveal"
+            data-dish-key="temaki"
+            data-category="sushi-small"
+            data-title="Five-Piece Temaki Sushi Set"
+            data-jp="手巻き寿司 五貫セット"
+            data-tag="Hand-Rolled"
+            data-image="assets/images/hero-temaki.jpg"
+            data-desc="Five crisp roasted-nori hand rolls filled to order with Masago Scallop, Salmon & Avocado, Masago Cucumber, sweet-glazed Grilled Eel, and golden Shrimp Tempura."
+            data-detail="Served on chilled stoneware alongside a warming lacquer bowl of seaweed miso soup and pickled ginger."
+          >
+            <div class="dish-card__media">
+              <img src="assets/images/hero-temaki.jpg" alt="Five-piece Temaki Sushi Hand Roll Set" width="1200" height="1000" loading="lazy" />
+              <span class="dish-card__tag">Hand-Rolled</span>
+              <span class="dish-card__zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </span>
+            </div>
+            <div class="dish-card__body">
+              <span class="dish-card__jp">手巻き寿司 五貫</span>
+              <h3 class="dish-card__title">Temaki Sushi Set</h3>
+              <p class="dish-card__desc">Crisp toasted nori cones filled with salmon, scallop tobiko, unagi &amp; prawn tempura.</p>
+            </div>
+          </button>
+
+          <!-- Dish 2 -->
+          <button
+            type="button"
+            class="dish-card reveal reveal-delay-1"
+            data-dish-key="unagi"
+            data-category="teishoku"
+            data-title="Grilled Eel Rice Bowl Set"
+            data-jp="うなぎ丼定食 · Unagi Don"
+            data-tag="Chef's Signature"
+            data-image="assets/images/dish-unagi.jpg"
+            data-desc="Tender fillets of freshwater eel brushed repeatedly with rich, caramelized kabayaki soy tare and flame-grilled until glistening over fluffy Japanese rice."
+            data-detail="Presented in a traditional vermilion lacquer bowl with seaweed miso soup, Japanese pickles, and shredded sengiri cabbage."
+          >
+            <div class="dish-card__media">
+              <img src="assets/images/dish-unagi.jpg" alt="Grilled Eel Rice Bowl Set Unagi Don in red lacquer bowl" width="880" height="880" loading="lazy" />
+              <span class="dish-card__tag">Chef's Signature</span>
+              <span class="dish-card__zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </span>
+            </div>
+            <div class="dish-card__body">
+              <span class="dish-card__jp">うなぎ丼定食</span>
+              <h3 class="dish-card__title">Grilled Eel Rice Bowl</h3>
+              <p class="dish-card__desc">Rich sweet-soy glazed unagi fillets over steamed Japanese rice with miso soup &amp; pickles.</p>
+            </div>
+          </button>
+
+          <!-- Dish 3 -->
+          <button
+            type="button"
+            class="dish-card reveal reveal-delay-2"
+            data-dish-key="oyster"
+            data-category="teishoku"
+            data-title="Oyster Cutlet Set"
+            data-jp="カキフライ定食 · Kakifurai"
+            data-tag="Guest Favourite"
+            data-image="assets/images/dish-oyster.jpg"
+            data-desc="Plump, briny oysters encased in delicate, airy Japanese panko breadcrumbs and fried to a light golden crisp — our most talked-about Derby house speciality."
+            data-detail="Rested on a wire-mesh rack with house tartar sauce, fresh lemon, fluffy sengiri cabbage, steamed rice, pickles, and miso soup."
+          >
+            <div class="dish-card__media">
+              <img src="assets/images/dish-oyster.jpg" alt="Crispy Japanese Oyster Cutlet Set Kakifurai Teishoku" width="960" height="720" loading="lazy" />
+              <span class="dish-card__tag">Guest Favourite</span>
+              <span class="dish-card__zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </span>
+            </div>
+            <div class="dish-card__body">
+              <span class="dish-card__jp">カキフライ定食</span>
+              <h3 class="dish-card__title">Oyster Cutlet Set</h3>
+              <p class="dish-card__desc">Five golden panko-crusted oysters served with tartar sauce, lemon, cabbage &amp; miso soup.</p>
+            </div>
+          </button>
+
+          <!-- Dish 4 -->
+          <button
+            type="button"
+            class="dish-card reveal reveal-delay-3"
+            data-dish-key="katsuCurry"
+            data-category="teishoku"
+            data-title="Japanese Katsu Curry Set"
+            data-jp="カツカレーセット"
+            data-tag="Comfort Classic"
+            data-image="assets/images/dish-katsu-curry.jpg"
+            data-desc="Succulent chicken or tender pork fillet cutlet fried to crisp perfection, sliced over steamed Japanese short-grain rice and bathed in slow-simmered aromatic curry."
+            data-detail="Served on a carved wooden tray alongside a crisp bowl of finely shredded sengiri cabbage, cucumber, and tomato."
+          >
+            <div class="dish-card__media">
+              <img src="assets/images/dish-katsu-curry.jpg" alt="Japanese Katsu Curry Set on carved wooden tray" width="720" height="720" loading="lazy" />
+              <span class="dish-card__tag">Comfort Classic</span>
+              <span class="dish-card__zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </span>
+            </div>
+            <div class="dish-card__body">
+              <span class="dish-card__jp">カツカレーセット</span>
+              <h3 class="dish-card__title">Katsu Curry Set</h3>
+              <p class="dish-card__desc">Golden panko cutlet paired with velvety, gently spiced Japanese curry &amp; fresh cabbage.</p>
+            </div>
+          </button>
+
+          <!-- Dish 5 -->
+          <button
+            type="button"
+            class="dish-card reveal"
+            data-dish-key="hokke"
+            data-category="teishoku"
+            data-title="Grilled Smoked Atka Mackerel Set"
+            data-jp="ホッケ開き定食 · Hokke"
+            data-tag="Traditional"
+            data-image="assets/images/dish-hokke.jpg"
+            data-desc="A beloved northern Japanese delicacy: whole butterflied Hokkaido-style Atka mackerel lightly smoked and char-grilled until juicy beneath crisp, savoury skin."
+            data-detail="Accompanied by freshly grated daikon radish with soy, crisp Japanese pickles, shredded cabbage, rice, and miso soup."
+          >
+            <div class="dish-card__media">
+              <img src="assets/images/dish-hokke.jpg" alt="Grilled Smoked Atka Mackerel Set Hokke with grated daikon" width="720" height="720" loading="lazy" />
+              <span class="dish-card__tag">Traditional</span>
+              <span class="dish-card__zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </span>
+            </div>
+            <div class="dish-card__body">
+              <span class="dish-card__jp">ホッケ開き定食</span>
+              <h3 class="dish-card__title">Smoked Atka Mackerel</h3>
+              <p class="dish-card__desc">Butterflied grilled Hokke fish with grated daikon radish, Japanese pickles &amp; miso soup.</p>
+            </div>
+          </button>
+
+          <!-- Dish 6 -->
+          <button
+            type="button"
+            class="dish-card reveal reveal-delay-1"
+            data-dish-key="karaage"
+            data-category="teishoku"
+            data-title="Japanese Fried Chicken Set"
+            data-jp="鶏唐揚げ定食 · Karaage"
+            data-tag="House Classic"
+            data-image="assets/images/dish-karaage.jpg"
+            data-desc="Bite-sized chicken thigh marinated in ginger, garlic, and soy, double-fried for a shattering crunch outside and juicy tenderness inside."
+            data-detail="Served on a natural oak tray with dual dipping sauces (scallion ponzu & creamy tartar), sengiri cabbage, rice, and miso soup."
+          >
+            <div class="dish-card__media">
+              <img src="assets/images/dish-karaage.jpg" alt="Japanese Fried Chicken Karaage Set meal" width="720" height="600" loading="lazy" />
+              <span class="dish-card__tag">House Classic</span>
+              <span class="dish-card__zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </span>
+            </div>
+            <div class="dish-card__body">
+              <span class="dish-card__jp">鶏唐揚げ定食</span>
+              <h3 class="dish-card__title">Crispy Karaage Set</h3>
+              <p class="dish-card__desc">Ginger-soy marinated Japanese fried chicken with dual dips, steamed rice &amp; cabbage.</p>
+            </div>
+          </button>
+
+          <!-- Dish 7 -->
+          <button
+            type="button"
+            class="dish-card reveal reveal-delay-2"
+            data-dish-key="takoyaki"
+            data-category="sushi-small"
+            data-title="Osaka-Style Octopus Takoyaki"
+            data-jp="たこ焼き · Six Pieces"
+            data-tag="Small Plate"
+            data-image="assets/images/dish-takoyaki.jpg"
+            data-desc="Golden, savoury batter spheres enveloping tender diced octopus, finished with tangy takoyaki glaze, Japanese mayonnaise, emerald aonori, and dancing bonito flakes."
+            data-detail="Served piping hot alongside crisp shredded cabbage — also available in a vegetarian Vegiyaki edition."
+          >
+            <div class="dish-card__media">
+              <img src="assets/images/dish-takoyaki.jpg" alt="Octopus Balls Takoyaki topped with bonito flakes and nori" width="680" height="680" loading="lazy" />
+              <span class="dish-card__tag">Small Plate</span>
+              <span class="dish-card__zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </span>
+            </div>
+            <div class="dish-card__body">
+              <span class="dish-card__jp">たこ焼き</span>
+              <h3 class="dish-card__title">Octopus Takoyaki</h3>
+              <p class="dish-card__desc">Crisp-edged savoury octopus spheres crowned with smoky katsuobushi bonito &amp; nori.</p>
+            </div>
+          </button>
+
+          <!-- Dish 8 -->
+          <button
+            type="button"
+            class="dish-card reveal reveal-delay-3"
+            data-dish-key="matcha"
+            data-category="sweet"
+            data-title="Matcha & Black Sesame Ice Cream"
+            data-jp="抹茶・黒ごまアイスクリーム"
+            data-tag="Sweet Finish"
+            data-image="assets/images/dish-matcha.jpg"
+            data-desc="A serene finale to your meal: velvety Uji-style matcha green tea and deeply toasted nutty black sesame ice cream, served chilled in fluted glass bowls."
+            data-detail="Pairs gracefully with our Cold Matcha Latte, Cold Oolong Tea, or freshly brewed Hot Japanese Green Tea."
+          >
+            <div class="dish-card__media">
+              <img src="assets/images/dish-matcha.jpg" alt="Matcha green tea and black sesame ice cream served on wooden board with iced tea" width="880" height="880" loading="lazy" />
+              <span class="dish-card__tag">Sweet Finish</span>
+              <span class="dish-card__zoom" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </span>
+            </div>
+            <div class="dish-card__body">
+              <span class="dish-card__jp">抹茶・黒ごまアイス</span>
+              <h3 class="dish-card__title">Matcha &amp; Black Sesame</h3>
+              <p class="dish-card__desc">Earthy Japanese green tea and toasted black sesame ice cream in chilled glass bowls.</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4 — MEET THE CHEF & CULINARY PHILOSOPHY (Deep Walnut)
+         Note for Client: Replace the photo src & Head Chef name/bio below
+         once final chef photography and personal biography are provided.
+         ==================================================================== -->
+    <section class="section bg-walnut" id="chef" aria-labelledby="chef-heading">
+      <div class="container chef-grid">
+        <div class="chef-visual reveal">
+          <div class="chef-frame">
+            <!-- Replace with Head Chef portrait photo when ready -->
+            <img
+              src="assets/images/chef-craft.jpg"
+              alt="Handcrafted five-piece temaki sushi stand plated with care alongside soy dispenser, Sapporo beer, and red lacquer miso soup"
+              width="1200"
+              height="800"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="chef-frame-bar">
+            <div>
+              <span class="chef-frame-bar__role" data-i18n="chefRole">Head Chef &amp; Culinary Lead · 料理長</span>
+              <strong class="chef-frame-bar__title" data-i18n="chefFrameTitle">Origami Kitchen — Derby</strong>
+            </div>
+            <div class="hanko-seal" aria-hidden="true">職人</div>
+          </div>
+        </div>
+
+        <div class="chef-content reveal reveal-delay-1">
+          <div class="eyebrow">
+            <span data-i18n="chefEyebrow">The Chef &amp; Craft</span> <span class="jp-sub">料理長の哲学</span>
+          </div>
+          <h2 class="section-title" id="chef-heading" data-i18n-html="chefTitleHtml">
+            Guided by Precision, <em>Seasonality</em> &amp; Heart
+          </h2>
+
+          <blockquote class="chef-quote" data-i18n="chefQuote">
+            “Like folding a single sheet of paper into something graceful, Japanese cooking asks for patience, clean lines, and deep respect for every ingredient.”
+          </blockquote>
+
+          <p class="chef-copy" data-i18n-html="chefCopyHtml">
+            At the heart of Origami's kitchen is a devotion to honest <em>washoku</em> craft. Every
+            service begins hours before our doors open: brewing umami-rich dashi for miso soup,
+            shredding crisp cabbage to feather-light ribbons, preparing house glazes for grilled eel
+            and yakitori, and calibrating oil temperatures so each panko cutlet arrives crisp without
+            heaviness. Our chef believes great Japanese dining needs no pretension — only freshness,
+            consistency, and genuine warmth at every table.
+          </p>
+
+          <div class="craft-list">
+            <div class="craft-item">
+              <div class="craft-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 20l6-6" />
+                  <path d="M9.5 14.5L19.5 4.5a1.5 1.5 0 0 1 0 2.1L12 14.5l-2.5 0Z" />
+                  <path d="M14 10l2 2" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n-html="craft1TitleHtml">Knife &amp; Texture <span>包丁の技</span></h3>
+                <p data-i18n-html="craft1DescHtml">Daily hand-cut sashimi fillings for crisp temaki cones and delicate, airy <em>sengiri</em> cabbage shredded to cleanse the palate.</p>
+              </div>
+            </div>
+
+            <div class="craft-item">
+              <div class="craft-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3c2.8 3.2 5.5 6 5.5 10a5.5 5.5 0 1 1-11 0c0-2.5 1.2-4.6 2.8-6.4.4 1.6 1.5 2.4 2.7 2.4-1-2.2-.8-4.2 0-6Z" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n-html="craft2TitleHtml">Fire &amp; Crispness <span>火入れと揚げ</span></h3>
+                <p data-i18n="craft2Desc">From tabletop-seared ox tongue and smoked Hokkaido mackerel to panko oysters rested on wire racks to stay dry and crisp.</p>
+              </div>
+            </div>
+
+            <div class="craft-item">
+              <div class="craft-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21C12 21 4 15.2 4 9.5A4.5 4.5 0 0 1 12 6.8 4.5 4.5 0 0 1 20 9.5C20 15.2 12 21 12 21Z" />
+                </svg>
+              </div>
+              <div>
+                <h3 data-i18n-html="craft3TitleHtml">Omotenashi Spirit <span>おもてなし</span></h3>
+                <p data-i18n="craft3Desc">Thoughtful hospitality for every guest — whether sharing evening drinks, enjoying a calm solo dinner, or dining with children.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5 — INTERACTIVE FULL MENU (OSHINAGAKI — NO PRICES)
+         ==================================================================== -->
+    <section class="section bg-washi" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">
+            <span data-i18n="menuEyebrow">Oshinagaki</span> <span class="jp-sub">お品書き</span>
+          </div>
+          <h2 class="section-title" id="menu-heading" data-i18n-html="menuTitleHtml">
+            Our Curated <em>Menu</em>
+          </h2>
+          <p class="section-lead" data-i18n="menuLead">
+            Authentic Japanese dishes prepared fresh to order for dine-in guests.
+            Please inform our team of any allergies or dietary preferences — vegetarian, vegan, and gluten-free choices are gladly accommodated.
+          </p>
+        </div>
+
+        <div class="menu-tabs-wrap reveal reveal-delay-1">
+          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+            <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" aria-controls="panel-sets" id="tab-sets" data-tab="panel-sets">
+              <span data-i18n="tabSets">Set Menus</span> <span class="tab-jp">定食</span>
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-sushi-curry" id="tab-sushi-curry" data-tab="panel-sushi-curry">
+              <span data-i18n="tabSushiCurry">Sushi, Curry &amp; Noodles</span> <span class="tab-jp">寿司・麺</span>
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-starters" id="tab-starters" data-tab="panel-starters">
+              <span data-i18n="tabStarters">Starters &amp; Singles</span> <span class="tab-jp">前菜・単品</span>
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-kids-sides" id="tab-kids-sides" data-tab="panel-kids-sides">
+              <span data-i18n="tabKidsSides">Kids &amp; Sides</span> <span class="tab-jp">お子様</span>
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-drinks-desserts" id="tab-drinks-desserts" data-tab="panel-drinks-desserts">
+              <span data-i18n="tabDrinksDesserts">Desserts &amp; Drinks</span> <span class="tab-jp">甘味・飲物</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="menu-board reveal reveal-delay-2">
+          <!-- TAB 1: SET MENUS -->
+          <div class="menu-panel is-active" id="panel-sets" role="tabpanel" aria-labelledby="tab-sets">
+            <div class="menu-panel__intro">
+              <h3 class="menu-panel__title"><span data-i18n="panelSetsTitle" style="font-family:inherit;font-size:inherit;font-weight:inherit;color:inherit;letter-spacing:normal;">Teishoku Set Menus</span> <span>定食</span></h3>
+              <p class="menu-panel__note" data-i18n="panelSetsNote">Served on a wooden tray with steamed Japanese rice, shredded sengiri cabbage &amp; seaweed miso soup.</p>
+            </div>
+
+            <div class="menu-columns">
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mOysterSet">Oyster Cutlet Set</h4>
+                  <span class="menu-item__jp">カキフライ定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mOysterSetDesc">Golden panko-breaded oysters served crisp on a wire rack with house tartar sauce and fresh lemon.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--sig" data-i18n="badgeSig">House Signature</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mUnagiSet">Grilled Eel Rice Bowl Set</h4>
+                  <span class="menu-item__jp">うなぎ丼定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mUnagiSetDesc">Sweet-soy glazed kabayaki grilled eel fillets arranged over steamed Japanese rice with pickles.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--sig" data-i18n="badgeChef">Chef's Pick</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mOxTongueSet">Grilled Ox Tongue Set</h4>
+                  <span class="menu-item__jp">牛タン焼き定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mOxTongueSetDesc">Thinly sliced seasoned ox tongue served with a traditional Japanese mini tabletop grill for tender searing.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--pop" data-i18n="badgeFav">Guest Favourite</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mHokkeSet">Grilled Smoked Atka Mackerel Set</h4>
+                  <span class="menu-item__jp">ホッケ開き定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mHokkeSetDesc">Whole butterflied Hokkaido-style smoked mackerel grilled to savoury tenderness with grated daikon.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mKaraageSet">Japanese Fried Chicken Set</h4>
+                  <span class="menu-item__jp">鶏唐揚げ定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mKaraageSetDesc">Crisp ginger-garlic soy marinated karaage chicken pieces accompanied by twin dipping sauces.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--pop" data-i18n="badgePop">Popular</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mChickenKatsuSet">Chicken Cutlet Set</h4>
+                  <span class="menu-item__jp">チキンカツ定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mChickenKatsuSetDesc">Tender chicken breast coated in light Japanese panko breadcrumbs and fried golden-crisp.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mPorkKatsuSet">Pork Fillet Cutlet Set</h4>
+                  <span class="menu-item__jp">ヒレカツ定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mPorkKatsuSetDesc">Delicate lean pork tenderloin medallions crisped in golden panko, served with rich tonkatsu sauce.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mTeriyakiSet">Teriyaki Chicken Set</h4>
+                  <span class="menu-item__jp">照り焼きチキン定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mTeriyakiSetDesc">Pan-seared chicken glazed in our glossy house-simmered sweet soy teriyaki reduction.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mShrimpSet">Shrimp Cutlet Set</h4>
+                  <span class="menu-item__jp">海老フライ定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mShrimpSetDesc">Succulent king prawns breaded in crispy golden panko and paired with creamy tartar sauce.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mVegCroqSet">Vegetable Croquette Cutlet Set</h4>
+                  <span class="menu-item__jp">野菜コロッケ定食</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mVegCroqSetDesc">Crisp panko-crusted Japanese potato and garden vegetable korokke, soft and comforting within.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--veg" data-i18n="badgeVeg">Vegetarian</span></div>
+              </article>
+            </div>
+
+            <div class="menu-visual-strip">
+              <figure class="menu-thumb">
+                <img src="assets/images/dish-oyster.jpg" alt="Oyster Cutlet Teishoku Set" width="960" height="720" loading="lazy" />
+                <figcaption><em style="font-style:normal;" data-i18n="thumbOyster">Oyster Cutlet Set</em> <span>カキフライ定食</span></figcaption>
+              </figure>
+              <figure class="menu-thumb">
+                <img src="assets/images/dish-hokke.jpg" alt="Grilled Smoked Atka Mackerel Set" width="720" height="720" loading="lazy" />
+                <figcaption><em style="font-style:normal;" data-i18n="thumbHokke">Smoked Atka Mackerel</em> <span>ホッケ開き定食</span></figcaption>
+              </figure>
+              <figure class="menu-thumb">
+                <img src="assets/images/dish-karaage.jpg" alt="Japanese Fried Chicken Karaage Set" width="720" height="600" loading="lazy" />
+                <figcaption><em style="font-style:normal;" data-i18n="thumbKaraage">Japanese Fried Chicken</em> <span>鶏唐揚げ定食</span></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- TAB 2: SUSHI, CURRY & NOODLES -->
+          <div class="menu-panel" id="panel-sushi-curry" role="tabpanel" aria-labelledby="tab-sushi-curry">
+            <div class="menu-panel__intro">
+              <h3 class="menu-panel__title"><span data-i18n="panelSushiTitle" style="font-family:inherit;font-size:inherit;font-weight:inherit;color:inherit;letter-spacing:normal;">Sushi Hand Rolls</span> <span>手巻き寿司</span></h3>
+              <p class="menu-panel__note" data-i18n="panelSushiNote">Hand-rolled to order in crisp roasted nori — fillings include Masago Scallop, Avocado Salmon, Masago Cucumber, Grilled Eel &amp; Shrimp Tempura.</p>
+            </div>
+
+            <div class="menu-columns">
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mTemaki5">Sushi Hand Roll 5pc With Miso Soup Set</h4>
+                  <span class="menu-item__jp">寿司巻き5貫 (味噌汁付き)</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mTemaki5Desc">All five signature temaki hand rolls presented on a wooden stand with pickled ginger and steaming seaweed miso soup.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--sig" data-i18n="badgeSig">House Signature</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mTemaki3">Sushi Hand Roll 3pc Set</h4>
+                  <span class="menu-item__jp">寿司巻き3貫セット</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mTemaki3Desc">A lighter tasting trio of crisp hand-rolled temaki cones, ideal alongside small plates or as a refined lunch.</p>
+              </article>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup__title"><em style="font-style:normal;" data-i18n="panelCurryTitle">Japanese Curry Sets</em> <span>カレーセット</span></h4>
+              <div class="menu-columns">
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mChickenCurry">Chicken Cutlet Curry Set</h4>
+                    <span class="menu-item__jp">チキンカツカレーセット</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mChickenCurryDesc">Crispy sliced chicken katsu atop Japanese rice with rich, gently spiced house curry and shredded cabbage.</p>
+                  <div class="menu-badges"><span class="diet-badge diet-badge--pop" data-i18n="badgePop">Popular</span></div>
+                </article>
+
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mPorkCurry">Pork Fillet Cutlet Curry Set</h4>
+                    <span class="menu-item__jp">ヒレカツカレーセット</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mPorkCurryDesc">Tender golden panko pork fillet served with aromatic Japanese curry sauce, rice, and fresh cabbage salad.</p>
+                </article>
+
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mVegCurry">Vegetable Croquette Curry Set</h4>
+                    <span class="menu-item__jp">野菜コロッケカレーセット</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mVegCurryDesc">Golden Japanese vegetable korokke paired with savoury Japanese curry, steamed rice, and crisp sengiri cabbage.</p>
+                  <div class="menu-badges"><span class="diet-badge diet-badge--veg" data-i18n="badgeVeg">Vegetarian</span></div>
+                </article>
+              </div>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup__title"><em style="font-style:normal;" data-i18n="panelNoodlesTitle">Wok-Seared Noodles</em> <span>焼きそば</span></h4>
+              <div class="menu-columns">
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mChickenYakisoba">Chicken Yakisoba</h4>
+                    <span class="menu-item__jp">鶏焼きそば</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mChickenYakisobaDesc">Savory Japanese wheat noodles wok-tossed with tender chicken, cabbage, and carrot, crowned with mayo, aonori &amp; bonito flakes.</p>
+                </article>
+
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mVegYakisoba">Vegetable Yakisoba</h4>
+                    <span class="menu-item__jp">野菜焼きそば</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mVegYakisobaDesc">Springy yakisoba noodles stir-fried with crisp seasonal vegetables and tangy-sweet Japanese yakisoba sauce.</p>
+                  <div class="menu-badges"><span class="diet-badge diet-badge--veg" data-i18n="badgeVeg">Vegetarian</span></div>
+                </article>
+              </div>
+            </div>
+
+            <div class="menu-visual-strip">
+              <figure class="menu-thumb">
+                <img src="assets/images/hero-temaki.jpg" alt="Five-piece Temaki Hand Roll Set" width="1200" height="1000" loading="lazy" />
+                <figcaption><em style="font-style:normal;" data-i18n="thumbTemaki">Temaki Hand Rolls</em> <span>手巻き寿司</span></figcaption>
+              </figure>
+              <figure class="menu-thumb">
+                <img src="assets/images/dish-katsu-curry.jpg" alt="Japanese Katsu Curry Set" width="720" height="720" loading="lazy" />
+                <figcaption><em style="font-style:normal;" data-i18n="thumbCurry">Katsu Curry Set</em> <span>カツカレー</span></figcaption>
+              </figure>
+              <figure class="menu-thumb">
+                <img src="assets/images/dish-yakisoba.jpg" alt="Chicken Yakisoba stir-fried noodles" width="640" height="640" loading="lazy" />
+                <figcaption><em style="font-style:normal;" data-i18n="thumbYakisoba">Chicken Yakisoba</em> <span>鶏焼きそば</span></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- TAB 3: STARTERS & SINGLE ITEMS -->
+          <div class="menu-panel" id="panel-starters" role="tabpanel" aria-labelledby="tab-starters">
+            <div class="menu-panel__intro">
+              <h3 class="menu-panel__title"><span data-i18n="panelStartersTitle" style="font-family:inherit;font-size:inherit;font-weight:inherit;color:inherit;letter-spacing:normal;">Starters &amp; Small Plates</span> <span>前菜・小皿</span></h3>
+              <p class="menu-panel__note" data-i18n="panelStartersNote">Ideal for sharing across the table alongside cold Asahi, Sapporo, or Japanese fruit sours.</p>
+            </div>
+
+            <div class="menu-columns">
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mTakoyaki">Octopus Balls Takoyaki (6pc)</h4>
+                  <span class="menu-item__jp">たこ焼き 6個</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mTakoyakiDesc">Crispy-outside, melting-inside Osaka octopus balls finished with house sauce, Japanese mayo, nori &amp; bonito.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--pop" data-i18n="badgePop">Popular</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mVegiyaki">Vegetable Balls Vegiyaki (6pc)</h4>
+                  <span class="menu-item__jp">野菜焼き 6個</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mVegiyakiDesc">Our meat-free homage to takoyaki, filled with finely diced vegetables and topped with savoury glaze.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--veg" data-i18n="badgeVeg">Vegetarian</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mYakitori">Yakitori Chicken Skewers (2pc)</h4>
+                  <span class="menu-item__jp">焼き鳥 2本</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mYakitoriDesc">Flame-kissed boneless chicken thigh skewers basted in rich caramelized sweet soy tare.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mChickenGyoza">Chicken &amp; Vegetable Fried Dumplings (5pc)</h4>
+                  <span class="menu-item__jp">鶏野菜餃子 5個</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mChickenGyozaDesc">Golden crispy Japanese gyoza served with soy-vinegar dipping sauce and freshly sliced spring onions.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mVegGyoza">Vegetable Fried Dumplings (5pc)</h4>
+                  <span class="menu-item__jp">野菜餃子 5個</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mVegGyozaDesc">Crisp blistered pastry parcels stuffed with fragrant seasoned vegetables and aromatic ginger.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--veg" data-i18n="badgeVeg">Vegetarian</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mFries">Seaweed Seasoned Potato Fries</h4>
+                  <span class="menu-item__jp">海苔塩ポテト</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mFriesDesc">Golden crisp potato fries dusted generously with fragrant Japanese aonori seaweed and sea salt.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--veg" data-i18n="badgeVeg">Vegetarian</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mEdamame">Edamame Beans</h4>
+                  <span class="menu-item__jp">枝豆</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mEdamameDesc">Tender blanched green soy pods finished simply with a delicate sprinkle of sea salt.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--veg" data-i18n="badgeVegan">Vegan</span></div>
+              </article>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup__title"><em style="font-style:normal;" data-i18n="panelSinglesTitle">Single Items À La Carte</em> <span>単品料理</span></h4>
+              <div class="menu-columns">
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mSingleOyster">Oyster Cutlet (4pc)</h4>
+                    <span class="menu-item__jp">カキフライ 4個</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mSingleOysterDesc">Four crisp panko-fried oysters served with house tartar sauce and fresh lemon.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mSingleKaraage">Japanese Fried Chicken (4pc)</h4>
+                    <span class="menu-item__jp">鶏唐揚げ 4個</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mSingleKaraageDesc">Crunchy ginger-soy marinated karaage chicken pieces fried fresh to order.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mSingleKatsu">Pork Fillet Cutlet (4pc) &amp; Chicken Cutlet (1pc)</h4>
+                    <span class="menu-item__jp">一口ヒレカツ・チキンカツ</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mSingleKatsuDesc">Classic golden panko-crusted pork tenderloin medallions or whole sliced chicken katsu.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mSingleShrimpCroq">Shrimp Cutlet (2pc) &amp; Vegetable Croquette (2pc)</h4>
+                    <span class="menu-item__jp">海老フライ・野菜コロッケ</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mSingleShrimpCroqDesc">Panko king prawns or crisp Japanese potato-vegetable korokke to complement any meal.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mSingleTeriyaki">Teriyaki Chicken (5pc)</h4>
+                    <span class="menu-item__jp">照り焼きチキン 5個</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mSingleTeriyakiDesc">Succulent glazed chicken pieces coated in warm sweet-savoury teriyaki sauce.</p>
+                </article>
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mSingleGrill">Grilled Ox Tongue &amp; Smoked Atka Mackerel</h4>
+                    <span class="menu-item__jp">牛タン・ホッケ開き</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mSingleGrillDesc">Our signature grilled delicacies available individually for sharing at the table.</p>
+                </article>
+              </div>
+            </div>
+
+            <div class="menu-visual-strip">
+              <figure class="menu-thumb">
+                <img src="assets/images/dish-takoyaki.jpg" alt="Takoyaki Octopus Balls" width="680" height="680" loading="lazy" />
+                <figcaption><em style="font-style:normal;" data-i18n="thumbTakoyaki">Octopus Takoyaki</em> <span>たこ焼き</span></figcaption>
+              </figure>
+              <figure class="menu-thumb">
+                <img src="assets/images/dish-gyoza.jpg" alt="Crispy Fried Gyoza Dumplings" width="660" height="660" loading="lazy" />
+                <figcaption><em style="font-style:normal;" data-i18n="thumbGyoza">Crispy Gyoza</em> <span>餃子</span></figcaption>
+              </figure>
+              <figure class="menu-thumb">
+                <img src="assets/images/dish-yakitori.jpg" alt="Glazed Yakitori Chicken Skewers" width="600" height="600" loading="lazy" />
+                <figcaption><em style="font-style:normal;" data-i18n="thumbYakitori">Yakitori Skewers</em> <span>焼き鳥</span></figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <!-- TAB 4: KIDS & SIDES -->
+          <div class="menu-panel" id="panel-kids-sides" role="tabpanel" aria-labelledby="tab-kids-sides">
+            <div class="menu-panel__intro">
+              <h3 class="menu-panel__title"><span data-i18n="panelKidsTitle" style="font-family:inherit;font-size:inherit;font-weight:inherit;color:inherit;letter-spacing:normal;">Kids Sets &amp; Traditional Sides</span> <span>お子様・添え物</span></h3>
+              <p class="menu-panel__note" data-i18n="panelKidsNote">Families are always warmly welcome — kids' sets come with shredded cabbage, seaweed fries, apple juice &amp; origami paper for little hands.</p>
+            </div>
+
+            <div class="menu-columns">
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mKidsKaraage">Kids Japanese Fried Chicken Set</h4>
+                  <span class="menu-item__jp">お子様鶏唐揚げセット</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mKidsKaraageDesc">Bite-sized crispy karaage chicken paired with seaweed-seasoned potato fries, fresh cabbage, and apple juice.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mKidsTakoyaki">Kids Octopus Balls Takoyaki Set</h4>
+                  <span class="menu-item__jp">お子様たこ焼きセット</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mKidsTakoyakiDesc">Warm, golden takoyaki balls accompanied by seaweed fries, crisp cabbage, and refreshing apple juice.</p>
+              </article>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup__title"><em style="font-style:normal;" data-i18n="panelSidesTitle">Traditional Accompaniments</em> <span>サイドディッシュ</span></h4>
+              <div class="menu-columns">
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mRice">Steamed Japanese Rice</h4>
+                    <span class="menu-item__jp">白ごはん</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mRiceDesc">Glossy, delicately sweet short-grain Japanese rice steamed fresh for every service.</p>
+                  <div class="menu-badges"><span class="diet-badge diet-badge--veg" data-i18n="badgeVegan">Vegan</span></div>
+                </article>
+
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mMiso">Seaweed Miso Soup</h4>
+                    <span class="menu-item__jp">味噌汁</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mMisoDesc">Warm, aromatic miso broth garnished with silky wakame seaweed and sliced spring onions.</p>
+                </article>
+
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mNatto">Japanese Fermented Soybeans (Natto)</h4>
+                    <span class="menu-item__jp">納豆</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mNattoDesc">An authentic Japanese staple rich in umami, served with traditional tare seasoning and mustard.</p>
+                  <div class="menu-badges"><span class="diet-badge diet-badge--veg" data-i18n="badgeTrad">Traditional</span></div>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <!-- TAB 5: DESSERTS & DRINKS -->
+          <div class="menu-panel" id="panel-drinks-desserts" role="tabpanel" aria-labelledby="tab-drinks-desserts">
+            <div class="menu-panel__intro">
+              <h3 class="menu-panel__title"><span data-i18n="panelDessertsTitle" style="font-family:inherit;font-size:inherit;font-weight:inherit;color:inherit;letter-spacing:normal;">Desserts &amp; Drinks</span> <span>甘味・お飲み物</span></h3>
+              <p class="menu-panel__note" data-i18n="panelDessertsNote">Japanese ice creams, freshly steeped teas, crisp lagers, and bright citrus Chu-Hi style sours.</p>
+            </div>
+
+            <div class="menu-columns">
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mMatchaIce">Matcha Green Tea Ice Cream</h4>
+                  <span class="menu-item__jp">抹茶アイスクリーム</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mMatchaIceDesc">Silky Japanese green tea ice cream balancing delicate bitterness with gentle creaminess.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--pop" data-i18n="badgePop">Popular</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mSesameIce">Black Sesame Ice Cream</h4>
+                  <span class="menu-item__jp">黒ごまアイスクリーム</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mSesameIceDesc">Velvety, intensely aromatic roasted black sesame gelato with a lingering nutty warmth.</p>
+                <div class="menu-badges"><span class="diet-badge diet-badge--sig" data-i18n="badgeChef">Chef's Pick</span></div>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mVanillaIce">Classic Vanilla Ice Cream</h4>
+                  <span class="menu-item__jp">バニラアイスクリーム</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mVanillaIceDesc">Smooth, fragrant vanilla bean ice cream served chilled in fluted glass.</p>
+              </article>
+
+              <article class="menu-item">
+                <div class="menu-item__head">
+                  <h4 class="menu-item__name" data-i18n="mTeas">Japanese Teas &amp; Matcha Latte</h4>
+                  <span class="menu-item__jp">お茶・抹茶ラテ</span>
+                </div>
+                <p class="menu-item__desc" data-i18n="mTeasDesc">Cold Matcha Latte, Cold Oolong Tea, Cold Japanese Green Tea, and soothing Hot Green Tea.</p>
+              </article>
+            </div>
+
+            <div class="menu-subgroup">
+              <h4 class="menu-subgroup__title"><em style="font-style:normal;" data-i18n="panelAlcoholTitle">Beers, Japanese Sours &amp; Soft Drinks</em> <span>お酒・ソフトドリンク</span></h4>
+              <div class="menu-columns">
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mBeers">Japanese Premium Lagers</h4>
+                    <span class="menu-item__jp">日本ビール</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mBeersDesc">Asahi Super Dry Beer, Sapporo Premium Beer, and crisp Asahi Super Dry 0.0% Alcohol-Free.</p>
+                </article>
+
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mSours">Japanese Vodka Fruit Sours (Chūhai)</h4>
+                    <span class="menu-item__jp">果実サワー</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mSoursDesc">Refreshing sparkling vodka sours crafted in Japanese Yuzu, Japanese Plum (Ume), Sicily Lemon, Grapefruit, Grape, Orange &amp; Pineapple.</p>
+                </article>
+
+                <article class="menu-item">
+                  <div class="menu-item__head">
+                    <h4 class="menu-item__name" data-i18n="mSoftDrinks">Japanese Juices &amp; Sodas</h4>
+                    <span class="menu-item__jp">ソフトドリンク</span>
+                  </div>
+                  <p class="menu-item__desc" data-i18n="mSoftDrinksDesc">Tsubumi Grape &amp; Tsubumi Peach fruit-pulp drinks, Japanese Grape Soda, Orange &amp; Apple Juice, Coke, Coke Zero &amp; Fanta Orange.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+
+          <div class="menu-footnote">
+            <span data-i18n="menuFoot1">Dine-in menu for illustration — seasonal specials may vary</span>
+            <span>·</span>
+            <span data-i18n="menuFoot2">Allergen information gladly provided by our staff</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6 — INTERACTIVE MINI-GAME (ORIGAMI TASTING CHALLENGE)
+         Illustrated cutouts of real Origami dishes + Web Audio koto chimes
+         ==================================================================== -->
+    <section class="section bg-indigo-lacquer" id="game" aria-labelledby="game-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">
+            <span data-i18n="gameEyebrow">Interactive Play</span> <span class="jp-sub">かるた遊び</span>
+          </div>
+          <h2 class="section-title" id="game-heading" data-i18n-html="gameTitleHtml">
+            Origami <em>Tasting Challenge</em>
+          </h2>
+          <p class="section-lead" data-i18n="gameLead">
+            Can you match our illustrated signature dishes to their names? Play a quick 5-round Japanese food quiz with gentle sound chimes!
+          </p>
+        </div>
+
+        <div class="game-stage reveal reveal-delay-1" id="gameStage">
+          <div class="game-topbar">
+            <span class="game-badge-pill">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3L20 11L12 21L4 11Z" />
+                <path d="M12 3V21" />
+              </svg>
+              ORIGAMI KARUTA · 5 ROUNDS
+            </span>
+
+            <button type="button" class="game-sound-btn" id="gameSoundBtn" aria-pressed="true">
+              <svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M11 5L6 9H2v6h4l5 4V5Z" stroke-linejoin="round" />
+                <path d="M15.5 8.5a5 5 0 0 1 0 7M18.8 5.8a9 9 0 0 1 0 12.4" stroke-linecap="round" />
+              </svg>
+              <svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M11 5L6 9H2v6h4l5 4V5Z" stroke-linejoin="round" />
+                <path d="M22 9l-6 6M16 9l6 6" stroke-linecap="round" />
+              </svg>
+              <span id="gameSoundText" data-i18n="gameSoundOn">Sound On</span>
+            </button>
+          </div>
+
+          <!-- Start View -->
+          <div class="game-start" id="gameStartView">
+            <div class="game-preview-fan" aria-hidden="true">
+              <div class="preview-sticker"><img src="assets/images/game/game-temaki.png" alt="" width="320" height="320" loading="lazy" /></div>
+              <div class="preview-sticker"><img src="assets/images/game/game-unagi.png" alt="" width="320" height="320" loading="lazy" /></div>
+              <div class="preview-sticker"><img src="assets/images/game/game-takoyaki.png" alt="" width="320" height="320" loading="lazy" /></div>
+              <div class="preview-sticker"><img src="assets/images/game/game-matcha.png" alt="" width="320" height="320" loading="lazy" /></div>
+            </div>
+
+            <h3 class="game-start__title" data-i18n="gameStartTitle">Test Your Japanese Food Instinct</h3>
+            <p class="game-start__desc" data-i18n="gameStartDesc">
+              Five quick rounds featuring hand-illustrated versions of real Origami Derby dishes. Read the dish name and tap the matching illustration.
+            </p>
+            <button type="button" class="btn btn-primary" id="gameStartBtn">
+              <span data-i18n="gameStartBtn">Start 5-Round Challenge</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <polygon points="6,4 20,12 6,20" fill="currentColor" stroke="none" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- Active Play View -->
+          <div class="game-play" id="gamePlayView" hidden>
+            <div class="game-hud">
+              <div><span data-i18n="gameRoundLabel">Round</span><strong id="gameRoundCounter">1 / 5</strong></div>
+              <div><span data-i18n="gameScoreLabel">Score</span><strong id="gameScoreCounter">0</strong></div>
+            </div>
+
+            <div class="game-progress-track" aria-hidden="true">
+              <div class="game-progress-fill" id="gameProgressFill"></div>
+            </div>
+
+            <div class="game-prompt-card">
+              <span class="game-prompt__prefix" data-i18n="gamePromptPrefix">Find this Origami dish:</span>
+              <h3 class="game-prompt__name" id="gamePromptName">Temaki Sushi Hand Rolls</h3>
+              <span class="game-prompt__jp" id="gamePromptJp">手巻き寿司</span>
+              <p class="game-prompt__clue" id="gamePromptClue"></p>
+            </div>
+
+            <div class="karuta-grid" id="gameOptionsGrid" role="group" aria-label="Dish illustration choices"></div>
+
+            <div class="game-feedback" id="gameFeedback" hidden aria-live="polite">
+              <p class="game-feedback__text" id="gameFeedbackText"></p>
+              <button type="button" class="btn btn-primary" id="gameNextBtn" data-i18n="gameNextBtn">Next Dish</button>
+            </div>
+          </div>
+
+          <!-- Results View -->
+          <div class="game-result" id="gameResultView" hidden aria-live="polite">
+            <div class="result-medal" id="gameResultScoreBadge">5 / 5</div>
+            <h3 class="result-rank" id="gameResultRank">Master Itamae · 料理達人</h3>
+            <p class="result-summary" id="gameResultSummaryText"></p>
+            <p class="result-sub" id="gameResultSub"></p>
+
+            <div class="result-recap" id="gameResultRecap"></div>
+
+            <div class="result-actions">
+              <button type="button" class="btn btn-primary" id="gamePlayAgainBtn" data-i18n="gamePlayAgain">Play Again</button>
+              <a href="#menu" class="btn btn-outline" data-i18n="gameBackToMenu">Explore Full Menu</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 7 — GUEST ACCLAIM STRIP (Warm Washi)
+         ==================================================================== -->
+    <section class="acclaim-strip" aria-label="Guest impressions">
+      <div class="container">
+        <div class="acclaim-grid">
+          <article class="acclaim-card reveal">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+            </div>
+            <blockquote data-i18n="acclaim1Quote">“Crisp, authentic Japanese cooking with generous teishoku portions — the fried oysters and unagi bowl are unforgettable.”</blockquote>
+            <cite data-i18n="acclaim1Cite">Derby Guest Highlight · 5.0★ Google Rating</cite>
+          </article>
+
+          <article class="acclaim-card reveal reveal-delay-1">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+            </div>
+            <blockquote data-i18n="acclaim2Quote">“Calm, stylish interior and genuinely welcoming staff who even brought origami paper for the children. A gem on Green Lane.”</blockquote>
+            <cite data-i18n="acclaim2Cite">Family Dining Experience · Derby</cite>
+          </article>
+
+          <article class="acclaim-card reveal reveal-delay-2">
+            <div class="stars" aria-label="5 out of 5 stars">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" /></svg>
+            </div>
+            <blockquote data-i18n="acclaim3Quote">“Love finishing dinner with black sesame and matcha ice cream before browsing the Japanese grocery shelves by the door.”</blockquote>
+            <cite data-i18n="acclaim3Cite">Local Food Lover · 140+ Five-Star Reviews</cite>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 8 — THE DINING SPACE & BOUTIQUE PANTRY (Sumi Charcoal)
+         ==================================================================== -->
+    <section class="section bg-fluted" id="pantry" aria-labelledby="pantry-heading">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="eyebrow">
+            <span data-i18n="pantryEyebrow">Dine &amp; Discover</span> <span class="jp-sub">空間と和食材ショップ</span>
+          </div>
+          <h2 class="section-title" id="pantry-heading" data-i18n-html="pantryTitleHtml">
+            Two Experiences <em>Under One Roof</em>
+          </h2>
+          <p class="section-lead" data-i18n="pantryLead">
+            Enjoy an unhurried meal inside our charcoal-and-oak dining room, then browse imported Japanese snacks, drinks, and culinary staples in our adjoining boutique shop.
+          </p>
+        </div>
+
+        <div class="pantry-grid">
+          <article class="space-card reveal">
+            <div class="space-card__media">
+              <img
+                src="assets/images/shopfront-origami.jpg"
+                alt="Origami Japanese Cuisine and Shop storefront at 26-28 Green Lane Derby"
+                width="1280"
+                height="720"
+                loading="lazy"
+              />
+            </div>
+            <div class="space-card__content">
+              <span class="space-card__jp" data-i18n="space1Jp">お食事処 · DINING SANCTUARY</span>
+              <h3 class="space-card__title" data-i18n="space1Title">Calm, Contemporary Japanese Interiors</h3>
+              <p class="space-card__text" data-i18n="space1Text">
+                Designed around warm natural textures — matte fluted charcoal walls, charred wood panelling,
+                walnut pedestal tables, and honey-oak chairs with woven seats — Origami offers an intimate
+                atmosphere equally suited to relaxed lunches, evening dates, and family celebrations.
+              </p>
+              <div class="space-tags">
+                <span class="space-tag" data-i18n="space1Tag1">Step-Free Access</span>
+                <span class="space-tag" data-i18n="space1Tag2">Family &amp; High Chairs</span>
+                <span class="space-tag" data-i18n="space1Tag3">Origami Crafts for Kids</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="space-card reveal reveal-delay-1">
+            <div class="space-card__media">
+              <img
+                src="assets/images/pantry-entrance.jpg"
+                alt="Origami boutique Japanese pantry entrance with warm pendant lights, cherry blossoms, linen noren and dark shelving"
+                width="900"
+                height="900"
+                loading="lazy"
+              />
+            </div>
+            <div class="space-card__content">
+              <span class="space-card__jp" data-i18n="space2Jp">和食材ショップ · BOUTIQUE PANTRY</span>
+              <h3 class="space-card__title" data-i18n="space2Title">Take a Taste of Japan Home</h3>
+              <p class="space-card__text" data-i18n="space2Text">
+                Right beside our warm timber entrance and cherry blossom arch sits our curated Japanese
+                grocery corner. Discover authentic soy and tonkatsu sauces, bottled roasted green teas,
+                classic Ramune marble sodas, Japanese snacks, and treats hand-picked for Derby food lovers.
+              </p>
+              <div class="space-tags">
+                <span class="space-tag" data-i18n="space2Tag1">Japanese Snacks</span>
+                <span class="space-tag" data-i18n="space2Tag2">Pantry Sauces &amp; Rice</span>
+                <span class="space-tag" data-i18n="space2Tag3">Ramune &amp; Bottled Teas</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 9 — VISIT US, HOURS & LOCATION (Deep Walnut Charcoal)
+         ==================================================================== -->
+    <section class="section bg-walnut" id="visit" aria-labelledby="visit-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="eyebrow">
+            <span data-i18n="visitEyebrow">Visit Origami</span> <span class="jp-sub">店舗のご案内</span>
+          </div>
+          <h2 class="section-title" id="visit-heading" data-i18n-html="visitTitleHtml">
+            Find Us in <em>Derby</em>
+          </h2>
+          <p class="section-lead" data-i18n="visitLead">
+            Walk-ins are always welcome, and for evening or weekend tables feel free to call our team directly.
+          </p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-panel reveal">
+            <div class="visit-row">
+              <div class="visit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M12 21s7-6.2 7-11.5A7 7 0 1 0 5 9.5C5 14.8 12 21 12 21Z" />
+                  <circle cx="12" cy="9.5" r="2.3" />
+                </svg>
+              </div>
+              <div>
+                <span class="visit-label" data-i18n="visitAddrLabel">Address · 住所</span>
+                <p class="visit-value">
+                  26–28 Green Lane<br />
+                  Derby, DE1 1RP, United Kingdom
+                </p>
+              </div>
+            </div>
+
+            <div class="visit-row">
+              <div class="visit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3.2 2" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div style="flex:1;">
+                <span class="visit-label" data-i18n="visitHoursLabel">Opening Hours · 営業時間</span>
+                <div class="hours-list" id="hoursList">
+                  <div class="hours-row" data-day="1"><strong data-i18n="dayMon">Monday</strong><span data-i18n="hoursClosed">Closed</span></div>
+                  <div class="hours-row" data-day="2"><strong data-i18n="dayTue">Tuesday</strong><span>17:30 – 21:00</span></div>
+                  <div class="hours-row" data-day="3"><strong data-i18n="dayWed">Wednesday</strong><span>17:30 – 21:00</span></div>
+                  <div class="hours-row" data-day="4"><strong data-i18n="dayThu">Thursday</strong><span>17:30 – 21:00</span></div>
+                  <div class="hours-row" data-day="5"><strong data-i18n="dayFri">Friday</strong><span><span class="time-slot">12:00 – 14:30</span> &amp; <span class="time-slot">17:30 – 21:30</span></span></div>
+                  <div class="hours-row" data-day="6"><strong data-i18n="daySat">Saturday</strong><span>12:00 – 21:30</span></div>
+                  <div class="hours-row" data-day="0"><strong data-i18n="daySun">Sunday</strong><span>12:00 – 15:00</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="visit-row">
+              <div class="visit-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div>
+                <span class="visit-label" data-i18n="visitContactLabel">Enquiries &amp; Table Bookings · お問い合わせ</span>
+                <p class="visit-value">
+                  <a href="tel:+447938100089">07938 100089</a><br />
+                  <a href="https://www.instagram.com/origamiderby/" target="_blank" rel="noopener noreferrer" data-i18n="visitInstaText">@origamiderby on Instagram</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="amenities-row">
+              <span class="amenity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="5" r="2" /><path d="M12 9v5l4 2M9 13a4 4 0 1 0 5.5 3.7" stroke-linecap="round" /></svg>
+                <span data-i18n="amenWheelchair">Wheelchair Accessible</span>
+              </span>
+              <span class="amenity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-6-4.5-6-10a6 6 0 0 1 12 0c0 5.5-6 10-6 10Z" /></svg>
+                <span data-i18n="amenFamily">Family Friendly</span>
+              </span>
+              <span class="amenity-chip">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3c4 0 8 4 8 10 0 4-3 8-8 8-4 0-8-3-8-8 0-6 4-10 8-10Z" /><path d="M12 8v8" /></svg>
+                <span data-i18n="amenDiet">Vegan &amp; GF Options</span>
+              </span>
+            </div>
+
+            <div class="visit-actions">
+              <a href="tel:+447938100089" class="btn btn-primary" data-i18n="btnCall">Call to Enquire</a>
+              <a href="https://maps.app.goo.gl/mCzH6k3SYrZQVPm76" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <span data-i18n="btnMaps">Open Google Maps</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="map-card reveal reveal-delay-1">
+            <div class="map-frame-wrap">
+              <iframe
+                title="Google Maps location for Origami Japanese Restaurant, 26-28 Green Lane, Derby DE1 1RP"
+                src="https://maps.google.com/maps?q=Origami%2026-28%20Green%20Ln%2C%20Derby%20DE1%201RP&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="map-footer">
+              <div class="map-footer__text">
+                <strong data-i18n="mapTitle">ORIGAMI — Japanese Cuisine &amp; Shop</strong>
+                <span data-i18n="mapSub">Green Lane, Derby City Centre · DE1 1RP</span>
+              </div>
+              <a href="https://maps.app.goo.gl/mCzH6k3SYrZQVPm76" target="_blank" rel="noopener noreferrer" class="nav-cta" style="display:inline-flex;" data-i18n="btnDirections">
+                Directions
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-lockup">
+            <svg class="brand-crest" aria-hidden="true"><use href="#origami-crest" /></svg>
+            <span class="brand-text">
+              <span class="brand-name">ORIGAMI</span>
+              <span class="brand-sub">おりがみ · JAPANESE CUISINE &amp; SHOP</span>
+            </span>
+          </a>
+          <p data-i18n="footerBrandDesc">
+            Authentic Japanese comfort dining, crisp hand-rolled temaki sushi, and a curated boutique
+            Japanese pantry in the heart of Derby.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerExplore">Explore</h4>
+          <ul>
+            <li><a href="#story" data-i18n="drawerStory">Our Story</a></li>
+            <li><a href="#dishes" data-i18n="drawerDishes">Signature Dishes</a></li>
+            <li><a href="#chef" data-i18n="drawerChef">The Chef</a></li>
+            <li><a href="#menu" data-i18n="drawerMenu">The Menu</a></li>
+            <li><a href="#game" data-i18n="drawerGame">Tasting Game</a></li>
+            <li><a href="#pantry" data-i18n="drawerPantry">Space &amp; Pantry</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerVisit">Visit &amp; Connect</h4>
+          <ul>
+            <li><a href="https://maps.app.goo.gl/mCzH6k3SYrZQVPm76" target="_blank" rel="noopener noreferrer">26–28 Green Lane, Derby DE1 1RP</a></li>
+            <li><a href="tel:+447938100089">Tel: 07938 100089</a></li>
+            <li><a href="https://www.instagram.com/origamiderby/" target="_blank" rel="noopener noreferrer">Instagram · @origamiderby</a></li>
+            <li><a href="#visit" data-i18n="footerHours">Opening Hours</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> <span data-i18n="footerRights">Origami Derby. All rights reserved.</span></p>
+        <a href="#home" class="back-to-top" aria-label="Back to top">
+          <span data-i18n="backToTop">Top</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       INTERACTIVE DISH DETAIL LIGHTBOX MODAL
+       ====================================================================== -->
+  <div class="lightbox" id="dishLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+    <div class="lightbox__dialog">
+      <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close dish preview">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M18 6L6 18M6 6l12 12" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <div class="lightbox__media">
+        <img id="lightboxImg" src="assets/images/hero-temaki.jpg" alt="" />
+      </div>
+
+      <div class="lightbox__content">
+        <span class="lightbox__tag" id="lightboxTag">Signature Dish</span>
+        <span class="lightbox__jp" id="lightboxJp"></span>
+        <h3 class="lightbox__title" id="lightboxTitle"></h3>
+        <p class="lightbox__desc" id="lightboxDesc"></p>
+        <div class="lightbox__detail" id="lightboxDetail"></div>
+
+        <div class="lightbox__nav">
+          <button type="button" class="lightbox__nav-btn" id="lightboxPrev" aria-label="Previous dish">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            <span data-i18n="lightboxPrev">Prev</span>
+          </button>
+          <button type="button" class="lightbox__nav-btn" id="lightboxNext" aria-label="Next dish">
+            <span data-i18n="lightboxNext">Next</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/game.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
